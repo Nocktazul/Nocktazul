@@ -1,8 +1,6 @@
 - 👋 Hi, I’m @Nocktazul
 - 👀 I’m interested in interesting things
-- 🌱 I’m currently learning how to live
-- 💞️ I’m looking to collaborate on nothing really
-- 📫 How to reach me, pray before sleeping«
+- 🌱 I’m currently learning MS Azure
 
 <!---
 Nocktazul/Nocktazul is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
